@@ -1,0 +1,34 @@
+    Do While SatirSonuYeri < Len(gec)
+
+        SatirSonuYeri2 = InStr(SatirSonuYeri, gec, vbCr, vbTextCompare)
+
+        If SatirSonuYeri2 = 0 Then
+            If satir = 0 Then
+                Do While tabyeri > 0
+                    tabyeri = InStr(tabyeri, gec, vbTab, vbTextCompare)
+                    If tabyeri > 0 Then sutun = sutun + 1: tabyeri = tabyeri + 1
+                Loop
+
+            End If
+
+            Exit Do
+        Else
+            SatirSonuYeri = SatirSonuYeri2
+            satir = satir + 1
+            
+            Do While tabyeri < SatirSonuYeri And tabyeri > 0
+                tabyeri = InStr(tabyeri, gec, vbTab, vbTextCompare)
+                If tabyeri > 0 And tabyeri < SatirSonuYeri Then gecicisutun = gecicisutun + 1: tabyeri = tabyeri + 1
+            Loop
+            
+            'MsgBox "Sütun sayýsý = " & gecicisutun
+            
+            If sutun < gecicisutun Then sutun = gecicisutun - 1
+            
+            gecicisutun = 1
+
+            
+            SatirSonuYeri = SatirSonuYeri + 2
+            tabyeri = SatirSonuYeri
+        End If
+    Loop

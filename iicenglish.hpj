@@ -1,0 +1,7 @@
+[OPTIONS]
+LCID=0x41f 0x0 0x0 ; Turkish
+REPORT=Yes
+HLP=iicenglish.hlp
+
+[FILES]
+iicenglish.rtf

@@ -1,0 +1,423 @@
+[Root]
+Most Recent Package=Standard Setup Package 1
+
+
+[Package|Dep File 1|Root]
+SubWizProgID=PDWizard.DepPkgSubWiz
+BuildFolder=C:\Documents and Settings\Administrator\Desktop\Mali\1.Vb\Calismalar\istatistik\package2
+
+[Package|Dep File 1|Configure DAO ISAMs]
+Applicable=No
+
+[Package|Dep File 1|Configure DAO ODBC]
+JetWorkspace=
+ODBCDirect=
+
+[Package|Dep File 1|Files Found]
+
+[Package|Dep File 1|Files Released]
+kayit.mae=
+deneme.txt=
+invivo.txt=
+invitro.txt=
+generated file.txt=
+deneme8.txt=
+deneme7.txt=
+deneme6.txt=
+deneme5.txt=
+deneme4.txt=
+deneme3.txt=
+deneme2.txt=
+rawdeneme01.txt=
+
+[Package|Dep File 1|Missing Dependency Information]
+C:\WINDOWS\SYSTEM\MACROMED\FLASH\SWFLASH.OCX=
+C:\Sheridan\SSDesWdg\SSform32.ocx=
+C:\WINDOWS\SYSTEM\sbpro_42.ocx=
+C:\Program Files\TeeChart Pro v4 ActiveX Control Evaluation\TeeChart.ocx=
+C:\WINDOWS\SYSTEM\Vsflex7L.ocx=
+C:\Sheridan\SSDesWdg\sstabs32.ocx=
+C:\Sheridan\SSDesWdg\ssdock32.ocx=
+C:\WINDOWS\SYSTEM\Vsflex7.ocx=
+C:\WINDOWS\SYSTEM\SizerOne.ocx=
+C:\Program Files\TeeChart Pro v4 ActiveX Control\teechart.ocx=
+C:\WINNT\system32\Vsflex7L.ocx=
+
+[Package|Dep File 1|Out-of-Date Dependency Information]
+C:\WINNT\system32\COMDLG32.OCX=
+
+[Package|Dep File 1|Files Added]
+c:\documents and settings\administrator\desktop\mali\1.vb\calismalar\istatistik\iic.hlp=
+
+[Package|Dep File 1|Files Removed]
+
+[Package|Dep File 1|Files In Project]
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=Yes
+C:\Sheridan\SSDesWdg\sstabs32.ocx=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MFC40.DLL=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MSVCRT40.DLL=Yes
+C:\Documents and Settings\Administrator\Desktop\Mali\1.Vb\Calismalar\istatistik\istatistik.exe=Yes
+C:\WINNT\system32\MSVBVM60.DLL=Yes
+C:\WINNT\system32\OLEAUT32.DLL=Yes
+C:\WINNT\system32\OLEPRO32.DLL=Yes
+C:\WINNT\system32\ASYCFILT.DLL=Yes
+C:\WINNT\system32\STDOLE2.TLB=Yes
+C:\WINNT\system32\COMDLG32.OCX=Yes
+C:\WINNT\system32\COMCTL32.OCX=Yes
+C:\WINNT\system32\Vsflex7L.ocx=Yes
+C:\Program Files\TeeChart Pro v4 ActiveX Control\teechart.ocx=Yes
+C:\WINNT\system32\threed32.ocx=Yes
+C:\Documents and Settings\Administrator\Desktop\Mali\1.Vb\Calismalar\istatistik\IICENGLISH.HLP=Yes
+C:\Documents and Settings\Administrator\Desktop\Mali\1.Vb\Calismalar\istatistik\IIC.HLP=Yes
+
+[Package|Dep File 1|Configure Registry Files]
+Applicable=No
+
+[Package|Dep File 1|Configure Remote Servers]
+Applicable=No
+
+[Package|Dep File 1|Install Locations]
+C:\WINDOWS\Desktop\Mali\1.Vb\Calismalar\istatistik\istatistik.exe=$(AppPath)
+C:\WINDOWS\SYSTEM\Msvbvm60.dll=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEAUT32.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEPRO32.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\ASYCFILT.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\STDOLE2.TLB=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\comdlg32.ocx=$(WinSysPath)
+C:\Sheridan\SSDesWdg\ssdock32.ocx=$(WinSysPath)
+C:\Sheridan\SSDesWdg\sstabs32.ocx=$(WinSysPath)
+C:\WINDOWS\SYSTEM\comctl32.ocx=$(WinSysPath)
+C:\WINDOWS\SYSTEM\Vsflex7L.ocx=$(WinSysPath)
+C:\Program Files\TeeChart Pro v4 ActiveX Control Evaluation\TeeChart.ocx=$(WinSysPath)
+C:\WINDOWS\SYSTEM\MSCOMCT2.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\COMCT332.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\sbpro_42.ocx=$(WinSysPath)
+C:\Sheridan\SSDesWdg\SSform32.ocx=$(WinSysPath)
+C:\WINDOWS\SYSTEM\RICHTX32.OCX=$(WinSysPath)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\RICHED32.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\MCI32.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\MACROMED\FLASH\SWFLASH.OCX=$(WinSysPath)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=$(AppPath)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=$(WinPath)
+C:\WINDOWS\SYSTEM\VB6STKIT.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=$(WinPath)
+C:\WINDOWS\SYSTEM\ssdock32.ocx=$(WinSysPath)
+C:\WINDOWS\SYSTEM\MFC42.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\MSVCRT.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\sstabs32.ocx=$(WinSysPath)
+C:\WINDOWS\SYSTEM\TeeChart.ocx=$(WinSysPath)
+C:\WINDOWS\SYSTEM\SSform32.ocx=$(WinSysPath)
+C:\WINDOWS\SYSTEM\SWFLASH.OCX=$(WinSysPath)
+C:\WINDOWS\Desktop\Mali\1.Vb\Calismalar\istatistik\RawDeneme01.txt=$(AppPath)
+C:\WINDOWS\Desktop\Mali\1.Vb\Calismalar\istatistik\deneme2.txt=$(AppPath)
+C:\WINDOWS\Desktop\Mali\1.Vb\Calismalar\istatistik\deneme3.txt=$(AppPath)
+C:\WINDOWS\Desktop\Mali\1.Vb\Calismalar\istatistik\deneme4.txt=$(AppPath)
+C:\WINDOWS\Desktop\Mali\1.Vb\Calismalar\istatistik\deneme5.txt=$(AppPath)
+C:\WINDOWS\Desktop\Mali\1.Vb\Calismalar\istatistik\deneme6.txt=$(AppPath)
+C:\WINDOWS\Desktop\Mali\1.Vb\Calismalar\istatistik\deneme7.txt=$(AppPath)
+C:\WINDOWS\Desktop\Mali\1.Vb\Calismalar\istatistik\deneme8.txt=$(AppPath)
+C:\WINDOWS\Desktop\Mali\1.Vb\Calismalar\istatistik\Generated File.txt=$(AppPath)
+C:\WINDOWS\Desktop\Mali\1.Vb\Calismalar\istatistik\invitro.txt=$(AppPath)
+C:\WINDOWS\Desktop\Mali\1.Vb\Calismalar\istatistik\invivo.txt=$(AppPath)
+C:\WINDOWS\Desktop\Mali\1.Vb\Calismalar\istatistik\deneme.txt=$(AppPath)
+C:\WINDOWS\SYSTEM\Vsflex7.ocx=$(WinSysPath)
+C:\WINDOWS\Desktop\Mali\1.Vb\Calismalar\istatistik\kayit.mae=$(AppPath)
+C:\WINDOWS\SYSTEM\SizerOne.ocx=$(WinSysPath)
+C:\WINDOWS\SYSTEM\threed32.ocx=$(WinSysPath)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MFC40.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MSVCRT40.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\Desktop\Mali\1.Vb\Calismalar\istatistik\IIC.HLP=$(AppPath)
+C:\Documents and Settings\Administrator\Desktop\Mali\1.Vb\Calismalar\istatistik\istatistik.exe=$(AppPath)
+C:\WINNT\system32\MSVBVM60.DLL=$(WinSysPathSysFile)
+C:\WINNT\system32\OLEAUT32.DLL=$(WinSysPathSysFile)
+C:\WINNT\system32\OLEPRO32.DLL=$(WinSysPathSysFile)
+C:\WINNT\system32\ASYCFILT.DLL=$(WinSysPathSysFile)
+C:\WINNT\system32\STDOLE2.TLB=$(WinSysPathSysFile)
+C:\WINNT\system32\COMDLG32.OCX=$(WinSysPath)
+C:\WINNT\system32\COMCTL32.OCX=$(WinSysPath)
+C:\WINNT\system32\Vsflex7L.ocx=$(WinSysPath)
+C:\Program Files\TeeChart Pro v4 ActiveX Control\teechart.ocx=$(WinSysPath)
+C:\WINNT\system32\threed32.ocx=$(WinSysPath)
+C:\Documents and Settings\Administrator\Desktop\Mali\1.Vb\Calismalar\istatistik\IICENGLISH.HLP=$(AppPath)
+C:\WINNT\system32\VB6STKIT.DLL=$(WinSysPathSysFile)
+C:\Documents and Settings\Administrator\Desktop\Mali\1.Vb\Calismalar\istatistik\IIC.HLP=$(AppPath)
+
+[Package|Dep File 1|Configure Shared Files]
+Applicable=Yes
+C:\WINDOWS\Desktop\Mali\1.Vb\Calismalar\istatistik\istatistik.exe=No
+C:\WINDOWS\Desktop\Mali\1.Vb\Calismalar\istatistik\RawDeneme01.txt=No
+C:\WINDOWS\Desktop\Mali\1.Vb\Calismalar\istatistik\deneme2.txt=No
+C:\WINDOWS\Desktop\Mali\1.Vb\Calismalar\istatistik\deneme3.txt=No
+C:\WINDOWS\Desktop\Mali\1.Vb\Calismalar\istatistik\deneme4.txt=No
+C:\WINDOWS\Desktop\Mali\1.Vb\Calismalar\istatistik\deneme5.txt=No
+C:\WINDOWS\Desktop\Mali\1.Vb\Calismalar\istatistik\deneme6.txt=No
+C:\WINDOWS\Desktop\Mali\1.Vb\Calismalar\istatistik\deneme7.txt=No
+C:\WINDOWS\Desktop\Mali\1.Vb\Calismalar\istatistik\deneme8.txt=No
+C:\WINDOWS\Desktop\Mali\1.Vb\Calismalar\istatistik\Generated File.txt=No
+C:\WINDOWS\Desktop\Mali\1.Vb\Calismalar\istatistik\invitro.txt=No
+C:\WINDOWS\Desktop\Mali\1.Vb\Calismalar\istatistik\invivo.txt=No
+C:\WINDOWS\Desktop\Mali\1.Vb\Calismalar\istatistik\deneme.txt=No
+C:\WINDOWS\Desktop\Mali\1.Vb\Calismalar\istatistik\kayit.mae=No
+C:\WINDOWS\Desktop\Mali\1.Vb\Calismalar\istatistik\IIC.HLP=No
+C:\Documents and Settings\Administrator\Desktop\Mali\1.Vb\Calismalar\istatistik\istatistik.exe=Yes
+C:\Documents and Settings\Administrator\Desktop\Mali\1.Vb\Calismalar\istatistik\IICENGLISH.HLP=Yes
+C:\Documents and Settings\Administrator\Desktop\Mali\1.Vb\Calismalar\istatistik\IIC.HLP=Yes
+
+[Package|Dep File 1|Distribution]
+Type=single
+Size=
+Title=In vitro - In vivo Kinetics
+
+[Package|Dep File 1|IconGroups]
+Group0=In vitro - In vivo Kinetics
+PrivateGroup0=False
+Parent0=$(Programs)
+
+[Package|Dep File 1|In vitro - In vivo Kinetics]
+Icon1=istatistik.exe
+Title1=In vitro - In vivo Kinetics
+StartIn1=$(AppPath)
+Key1=Icon1
+
+[Package|Dep File 1|DepFile]
+DepCabFile=istatistik.CAB
+DepCabRun=istatistik.INF
+
+[Package|Dep File 1|Package]
+PackageFolder=C:\Documents and Settings\Administrator\Desktop\Mali\1.Vb\Calismalar\istatistik\package2
+ProjectFolder=C:\Documents and Settings\Administrator\Desktop\Mali\1.Vb\Calismalar\istatistik
+ServerSideCab=
+File1=C:\Documents and Settings\Administrator\Desktop\Mali\1.Vb\Calismalar\istatistik\package2\istatistik.DEP
+Handler1=PDWizard.FolderDplySubWiz
+Handler2=PDWizard.WebPostDplySubWiz
+
+
+[Package|Standard Setup Package 1|Root]
+SubWizProgID=PDWizard.SetupPkgSubWiz
+BuildFolder=C:\Documents and Settings\Administrator\Desktop\Istatistik
+
+[Package|Standard Setup Package 1|Configure DAO ISAMs]
+Applicable=No
+
+[Package|Standard Setup Package 1|Configure DAO ODBC]
+JetWorkspace=
+ODBCDirect=
+
+[Package|Standard Setup Package 1|Files Found]
+IIC.HLP=C:\Documents and Settings\Administrator\My Documents\Mali\Calismalar\istatistik\IIC.HLP
+
+[Package|Standard Setup Package 1|Files Released]
+kayit.mae=
+deneme.txt=
+invivo.txt=
+invitro.txt=
+generated file.txt=
+deneme8.txt=
+deneme7.txt=
+deneme6.txt=
+deneme5.txt=
+deneme4.txt=
+deneme3.txt=
+deneme2.txt=
+rawdeneme01.txt=
+
+[Package|Standard Setup Package 1|Missing Dependency Information]
+C:\WINDOWS\SYSTEM\MACROMED\FLASH\SWFLASH.OCX=
+C:\Sheridan\SSDesWdg\SSform32.ocx=
+C:\WINDOWS\SYSTEM\sbpro_42.ocx=
+C:\Program Files\TeeChart Pro v4 ActiveX Control Evaluation\TeeChart.ocx=
+C:\WINDOWS\SYSTEM\Vsflex7L.ocx=
+C:\Sheridan\SSDesWdg\sstabs32.ocx=
+C:\Sheridan\SSDesWdg\ssdock32.ocx=
+C:\WINDOWS\SYSTEM\Vsflex7.ocx=
+C:\WINDOWS\SYSTEM\SizerOne.ocx=
+C:\Program Files\TeeChart Pro v4 ActiveX Control\teechart.ocx=
+C:\WINNT\system32\Vsflex7L.ocx=
+C:\Program Files\Shreridan\SSDesWdg\sstabs32.ocx=
+
+[Package|Standard Setup Package 1|Out-of-Date Dependency Information]
+C:\WINNT\system32\COMDLG32.OCX=
+
+[Package|Standard Setup Package 1|Files Added]
+c:\documents and settings\administrator\my documents\mali\calismalar\istatistik\iic.hlp=
+c:\documents and settings\administrator\my documents\mali\calismalar\istatistik\kayit.mae=
+c:\documents and settings\administrator\my documents\mali\calismalar\istatistik\sample.mae=
+
+[Package|Standard Setup Package 1|Files Removed]
+
+[Package|Standard Setup Package 1|Files In Project]
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MFC40.DLL=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MSVCRT40.DLL=Yes
+C:\Program Files\TeeChart Pro v4 ActiveX Control\teechart.ocx=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEAUT32.DLL=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEPRO32.DLL=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\ASYCFILT.DLL=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\STDOLE2.TLB=Yes
+C:\Documents and Settings\Administrator\My Documents\Mali\Calismalar\istatistik\istatistik.exe=Yes
+C:\WINNT\system32\msvbvm60.dll=Yes
+C:\WINNT\system32\COMDLG32.OCX=Yes
+C:\Sheridan\SSDesWdg\sstabs32.ocx=Yes
+C:\WINNT\system32\mfc42.dll=Yes
+C:\WINNT\system32\msvcrt.dll=Yes
+C:\WINNT\system32\COMCTL32.OCX=Yes
+C:\WINNT\system32\Vsflex7L.ocx=Yes
+C:\WINNT\system32\threed32.ocx=Yes
+C:\Documents and Settings\Administrator\My Documents\Mali\Calismalar\istatistik\IICENGLISH.HLP=Yes
+C:\WINNT\system32\VB6STKIT.DLL=Yes
+C:\Documents and Settings\Administrator\My Documents\Mali\Calismalar\istatistik\IIC.HLP=Yes
+C:\Documents and Settings\Administrator\My Documents\Mali\Calismalar\istatistik\sample.mae=Yes
+C:\Documents and Settings\Administrator\My Documents\Mali\Calismalar\istatistik\kayit.mae=Yes
+
+[Package|Standard Setup Package 1|Configure Registry Files]
+Applicable=No
+
+[Package|Standard Setup Package 1|Configure Remote Servers]
+Applicable=No
+
+[Package|Standard Setup Package 1|Install Locations]
+C:\WINDOWS\Desktop\Mali\1.Vb\Calismalar\istatistik\istatistik.exe=$(AppPath)
+C:\WINDOWS\SYSTEM\Msvbvm60.dll=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEAUT32.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEPRO32.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\ASYCFILT.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\STDOLE2.TLB=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\comdlg32.ocx=$(WinSysPath)
+C:\Sheridan\SSDesWdg\ssdock32.ocx=$(WinSysPath)
+C:\Sheridan\SSDesWdg\sstabs32.ocx=$(WinSysPath)
+C:\WINDOWS\SYSTEM\comctl32.ocx=$(WinSysPath)
+C:\WINDOWS\SYSTEM\Vsflex7L.ocx=$(WinSysPath)
+C:\Program Files\TeeChart Pro v4 ActiveX Control Evaluation\TeeChart.ocx=$(WinSysPath)
+C:\WINDOWS\SYSTEM\MSCOMCT2.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\COMCT332.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\sbpro_42.ocx=$(WinSysPath)
+C:\Sheridan\SSDesWdg\SSform32.ocx=$(WinSysPath)
+C:\WINDOWS\SYSTEM\RICHTX32.OCX=$(WinSysPath)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\RICHED32.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\MCI32.OCX=$(WinSysPath)
+C:\WINDOWS\SYSTEM\MACROMED\FLASH\SWFLASH.OCX=$(WinSysPath)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=$(AppPath)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=$(WinPath)
+C:\WINDOWS\SYSTEM\VB6STKIT.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=$(WinPath)
+C:\WINDOWS\SYSTEM\ssdock32.ocx=$(WinSysPath)
+C:\WINDOWS\SYSTEM\MFC42.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\MSVCRT.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\SYSTEM\sstabs32.ocx=$(WinSysPath)
+C:\WINDOWS\SYSTEM\TeeChart.ocx=$(WinSysPath)
+C:\WINDOWS\SYSTEM\SSform32.ocx=$(WinSysPath)
+C:\WINDOWS\SYSTEM\SWFLASH.OCX=$(WinSysPath)
+C:\WINDOWS\Desktop\Mali\1.Vb\Calismalar\istatistik\RawDeneme01.txt=$(AppPath)
+C:\WINDOWS\Desktop\Mali\1.Vb\Calismalar\istatistik\deneme2.txt=$(AppPath)
+C:\WINDOWS\Desktop\Mali\1.Vb\Calismalar\istatistik\deneme3.txt=$(AppPath)
+C:\WINDOWS\Desktop\Mali\1.Vb\Calismalar\istatistik\deneme4.txt=$(AppPath)
+C:\WINDOWS\Desktop\Mali\1.Vb\Calismalar\istatistik\deneme5.txt=$(AppPath)
+C:\WINDOWS\Desktop\Mali\1.Vb\Calismalar\istatistik\deneme6.txt=$(AppPath)
+C:\WINDOWS\Desktop\Mali\1.Vb\Calismalar\istatistik\deneme7.txt=$(AppPath)
+C:\WINDOWS\Desktop\Mali\1.Vb\Calismalar\istatistik\deneme8.txt=$(AppPath)
+C:\WINDOWS\Desktop\Mali\1.Vb\Calismalar\istatistik\Generated File.txt=$(AppPath)
+C:\WINDOWS\Desktop\Mali\1.Vb\Calismalar\istatistik\invitro.txt=$(AppPath)
+C:\WINDOWS\Desktop\Mali\1.Vb\Calismalar\istatistik\invivo.txt=$(AppPath)
+C:\WINDOWS\Desktop\Mali\1.Vb\Calismalar\istatistik\deneme.txt=$(AppPath)
+C:\WINDOWS\SYSTEM\Vsflex7.ocx=$(WinSysPath)
+C:\WINDOWS\Desktop\Mali\1.Vb\Calismalar\istatistik\kayit.mae=$(AppPath)
+C:\WINDOWS\SYSTEM\SizerOne.ocx=$(WinSysPath)
+C:\WINDOWS\SYSTEM\threed32.ocx=$(WinSysPath)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MFC40.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MSVCRT40.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\Desktop\Mali\1.Vb\Calismalar\istatistik\IIC.HLP=$(AppPath)
+C:\Documents and Settings\Administrator\Desktop\Mali\1.Vb\Calismalar\istatistik\istatistik.exe=$(AppPath)
+C:\WINNT\system32\MSVBVM60.DLL=$(WinSysPathSysFile)
+C:\WINNT\system32\OLEAUT32.DLL=$(WinSysPathSysFile)
+C:\WINNT\system32\OLEPRO32.DLL=$(WinSysPathSysFile)
+C:\WINNT\system32\ASYCFILT.DLL=$(WinSysPathSysFile)
+C:\WINNT\system32\STDOLE2.TLB=$(WinSysPathSysFile)
+C:\WINNT\system32\COMDLG32.OCX=$(WinSysPath)
+C:\WINNT\system32\COMCTL32.OCX=$(WinSysPath)
+C:\WINNT\system32\Vsflex7L.ocx=$(WinSysPath)
+C:\Program Files\TeeChart Pro v4 ActiveX Control\teechart.ocx=$(WinSysPath)
+C:\WINNT\system32\threed32.ocx=$(WinSysPath)
+C:\Documents and Settings\Administrator\Desktop\Mali\1.Vb\Calismalar\istatistik\IICENGLISH.HLP=$(AppPath)
+C:\WINNT\system32\VB6STKIT.DLL=$(WinSysPathSysFile)
+C:\Documents and Settings\Administrator\Desktop\Mali\1.Vb\Calismalar\istatistik\IIC.HLP=$(AppPath)
+C:\Documents and Settings\Administrator.IZEF\Desktop\Mali\1.Vb\Calismalar\istatistik\istatistik.exe=$(AppPath)
+C:\WIN2000\system32\msvbvm60.dll=$(WinSysPathSysFile)
+C:\WIN2000\system32\COMDLG32.OCX=$(WinSysPath)
+C:\Program Files\Shreridan\SSDesWdg\sstabs32.ocx=$(WinSysPath)
+C:\WIN2000\system32\COMCTL32.OCX=$(WinSysPath)
+C:\WIN2000\system32\Vsflex7L.ocx=$(WinSysPath)
+C:\WIN2000\system32\Threed32.ocx=$(WinSysPath)
+C:\Documents and Settings\Administrator.IZEF\Desktop\Mali\1.Vb\Calismalar\istatistik\IICENGLISH.HLP=$(AppPath)
+C:\WIN2000\system32\VB6STKIT.DLL=$(WinSysPathSysFile)
+C:\Documents and Settings\Administrator.IZEF\Desktop\Mali\1.Vb\Calismalar\istatistik\IIC.HLP=$(AppPath)
+C:\Documents and Settings\Administrator.IZEF\Desktop\Mali\1.Vb\Calismalar\istatistik\kayit.mae=$(AppPath)
+C:\Documents and Settings\Administrator.IZEF\Desktop\Mali\1.Vb\Calismalar\istatistik\sample.mae=$(AppPath)
+C:\Documents and Settings\Administrator\My Documents\Mali\Calismalar\istatistik\istatistik.exe=$(AppPath)
+C:\WINNT\system32\mfc42.dll=$(WinSysPathSysFile)
+C:\WINNT\system32\msvcrt.dll=$(WinSysPathSysFile)
+C:\Documents and Settings\Administrator\My Documents\Mali\Calismalar\istatistik\IICENGLISH.HLP=$(AppPath)
+C:\Documents and Settings\Administrator\My Documents\Mali\Calismalar\istatistik\IIC.HLP=$(AppPath)
+C:\Documents and Settings\Administrator\My Documents\Mali\Calismalar\istatistik\sample.mae=$(AppPath)
+C:\Documents and Settings\Administrator\My Documents\Mali\Calismalar\istatistik\kayit.mae=$(AppPath)
+
+[Package|Standard Setup Package 1|Configure Shared Files]
+Applicable=Yes
+C:\WINDOWS\Desktop\Mali\1.Vb\Calismalar\istatistik\istatistik.exe=No
+C:\WINDOWS\Desktop\Mali\1.Vb\Calismalar\istatistik\RawDeneme01.txt=No
+C:\WINDOWS\Desktop\Mali\1.Vb\Calismalar\istatistik\deneme2.txt=No
+C:\WINDOWS\Desktop\Mali\1.Vb\Calismalar\istatistik\deneme3.txt=No
+C:\WINDOWS\Desktop\Mali\1.Vb\Calismalar\istatistik\deneme4.txt=No
+C:\WINDOWS\Desktop\Mali\1.Vb\Calismalar\istatistik\deneme5.txt=No
+C:\WINDOWS\Desktop\Mali\1.Vb\Calismalar\istatistik\deneme6.txt=No
+C:\WINDOWS\Desktop\Mali\1.Vb\Calismalar\istatistik\deneme7.txt=No
+C:\WINDOWS\Desktop\Mali\1.Vb\Calismalar\istatistik\deneme8.txt=No
+C:\WINDOWS\Desktop\Mali\1.Vb\Calismalar\istatistik\Generated File.txt=No
+C:\WINDOWS\Desktop\Mali\1.Vb\Calismalar\istatistik\invitro.txt=No
+C:\WINDOWS\Desktop\Mali\1.Vb\Calismalar\istatistik\invivo.txt=No
+C:\WINDOWS\Desktop\Mali\1.Vb\Calismalar\istatistik\deneme.txt=No
+C:\WINDOWS\Desktop\Mali\1.Vb\Calismalar\istatistik\kayit.mae=No
+C:\WINDOWS\Desktop\Mali\1.Vb\Calismalar\istatistik\IIC.HLP=No
+C:\Documents and Settings\Administrator\Desktop\Mali\1.Vb\Calismalar\istatistik\istatistik.exe=Yes
+C:\Documents and Settings\Administrator\Desktop\Mali\1.Vb\Calismalar\istatistik\IICENGLISH.HLP=Yes
+C:\Documents and Settings\Administrator\Desktop\Mali\1.Vb\Calismalar\istatistik\IIC.HLP=Yes
+C:\Documents and Settings\Administrator.IZEF\Desktop\Mali\1.Vb\Calismalar\istatistik\istatistik.exe=Yes
+C:\Documents and Settings\Administrator.IZEF\Desktop\Mali\1.Vb\Calismalar\istatistik\IICENGLISH.HLP=Yes
+C:\Documents and Settings\Administrator.IZEF\Desktop\Mali\1.Vb\Calismalar\istatistik\IIC.HLP=Yes
+C:\Documents and Settings\Administrator.IZEF\Desktop\Mali\1.Vb\Calismalar\istatistik\kayit.mae=Yes
+C:\Documents and Settings\Administrator.IZEF\Desktop\Mali\1.Vb\Calismalar\istatistik\sample.mae=No
+C:\Documents and Settings\Administrator\My Documents\Mali\Calismalar\istatistik\istatistik.exe=No
+C:\Documents and Settings\Administrator\My Documents\Mali\Calismalar\istatistik\IICENGLISH.HLP=No
+C:\Documents and Settings\Administrator\My Documents\Mali\Calismalar\istatistik\IIC.HLP=No
+C:\Documents and Settings\Administrator\My Documents\Mali\Calismalar\istatistik\sample.mae=No
+C:\Documents and Settings\Administrator\My Documents\Mali\Calismalar\istatistik\kayit.mae=No
+
+[Package|Standard Setup Package 1|Distribution]
+Type=single
+Size=
+Title=In vitro - In vivo Kinetics
+
+[Package|Standard Setup Package 1|IconGroups]
+Group0=In vitro - In vivo Kinetics
+PrivateGroup0=0
+Parent0=$(Programs)
+
+[Package|Standard Setup Package 1|In vitro - In vivo Kinetics]
+Icon1=istatistik.exe
+Title1=In vitro - In vivo Kinetics
+StartIn1=$(AppPath)
+Key1=Icon1
+
+[Package|Standard Setup Package 1|Package]
+PackageFolder=C:\Documents and Settings\Administrator\Desktop\Istatistik
+ProjectFolder=C:\Documents and Settings\Administrator\My Documents\Mali\Calismalar\istatistik
+ServerSideCab=
+File1=C:\Documents and Settings\Administrator\Desktop\Istatistik\setup.exe
+File2=C:\Documents and Settings\Administrator\Desktop\Istatistik\Setup.Lst
+File3=C:\Documents and Settings\Administrator\Desktop\Istatistik\istatistik.CAB
+Handler1=PDWizard.FolderDplySubWiz
+Handler2=PDWizard.WebPostDplySubWiz

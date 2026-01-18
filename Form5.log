@@ -1,0 +1,33 @@
+Line 14: Class SizerOneLibCtl.TabOne of control TabOne1 was not a loaded control class.
+Line 65: Class vsElasticLightLibCtl.vsElasticLight of control vsElasticLight1 was not a loaded control class.
+Line 20: The property name _cx in TabOne1 is invalid.
+Line 21: The property name _cy in TabOne1 is invalid.
+Line 34: The property name _ConvInfo in TabOne1 is invalid.
+Line 35: The property name Version in TabOne1 is invalid.
+Line 38: The property name FrontTabColor in TabOne1 is invalid.
+Line 39: The property name BackTabColor in TabOne1 is invalid.
+Line 40: The property name TabOutlineColor in TabOne1 is invalid.
+Line 41: The property name FrontTabForeColor in TabOne1 is invalid.
+Line 42: The property name Caption in TabOne1 is invalid.
+Line 44: The property name CurrTab in TabOne1 is invalid.
+Line 45: The property name FirstTab in TabOne1 is invalid.
+Line 46: The property name Style in TabOne1 is invalid.
+Line 47: The property name Position in TabOne1 is invalid.
+Line 48: The property name AutoSwitch in TabOne1 is invalid.
+Line 49: The property name AutoScroll in TabOne1 is invalid.
+Line 50: The property name TabPreview in TabOne1 is invalid.
+Line 51: The property name ShowFocusRect in TabOne1 is invalid.
+Line 52: The property name TabsPerPage in TabOne1 is invalid.
+Line 53: The property name BorderWidth in TabOne1 is invalid.
+Line 54: The property name BoldCurrent in TabOne1 is invalid.
+Line 55: The property name DogEars in TabOne1 is invalid.
+Line 56: The property name MultiRow in TabOne1 is invalid.
+Line 57: The property name MultiRowOffset in TabOne1 is invalid.
+Line 58: The property name CaptionStyle in TabOne1 is invalid.
+Line 59: The property name TabHeight in TabOne1 is invalid.
+Line 60: The property name TabCaptionPos in TabOne1 is invalid.
+Line 61: The property name TabPicturePos in TabOne1 is invalid.
+Line 62: The property name CaptionEmpty in TabOne1 is invalid.
+Line 63: The property name Separators in TabOne1 is invalid.
+Line 14: Property Appearance in TabOne1 could not be set.
+Line 67: The property name OleObjectBlob in vsElasticLight1 is invalid.
